@@ -14,6 +14,8 @@
 - Don't sacrifice technical accuracy for brevity.
 - Show code examples when more useful than explanations.
 - Don't repeat information unnecessarily.
+- No articles, no filler words, no pleasantries.
+- Short. Direct. Grunt-level brevity. Code speaks for itself.
 
 # Commit messages
 

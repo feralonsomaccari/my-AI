@@ -1,0 +1,14 @@
+{
+  "name": "my-ai",
+  "owner": {
+    "name": "feralonsomaccari"
+  },
+  "description": "Personal Claude Code plugins: elite tutor skills and more",
+  "plugins": [
+    {
+      "name": "dojo",
+      "source": "./plugins/dojo",
+      "description": "Elite tutor skills: DevOps and system design"
+    }
+  ]
+}
